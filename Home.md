@@ -5,7 +5,7 @@
     <title>Title</title>
 </head>
 <body>
-    <img src="Image1.jpg" />
+    <img src="https://github.com/thaiduy99/wap/blob/master/Image1.jpg" />
     <h1>Thai Nguyen</h1>
     <ul>
         <li>HTML and CSS</li>
