@@ -14,7 +14,7 @@
         <li>JavaScript for Modern Web Apps</li>
         <li>JavaScript Programming Environment</li>
     </ul>
-    <a href="http://validator.w3.org/check?uri=referer">
+    <a href="https://validator.w3.org/check?uri=referer">
         <img src="http://mumstudents.org/cs472/2013-09/images/w3c-html.png" alt="validate"/>
 
 
