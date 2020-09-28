@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
 </head>
 <body>
     <img src="https://github.com/thaiduy99/wap/blob/master/Image1.jpg" />
